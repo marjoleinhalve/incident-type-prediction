@@ -1,0 +1,7 @@
+model,best_params,n splits
+Logistic regression (no weights),"{""model__C"": 10}",2
+Logistic regression (no weights),"{""model__C"": 1}",13
+Logistic regression (weighted),"{""model__C"": 10}",5
+Logistic regression (weighted),"{""model__C"": 1}",10
+Random forest (weighted),"{""model__max_depth"": 12, ""model__min_samples_leaf"": 10}",15
+XGBoost (weighted),"{""model__learning_rate"": 0.1, ""model__max_depth"": 8}",15

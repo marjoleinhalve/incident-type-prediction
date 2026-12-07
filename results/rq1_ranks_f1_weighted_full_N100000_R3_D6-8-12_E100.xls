@@ -1,0 +1,7 @@
+model,mean rank,% of splits best,n splits best
+Dummy (majority class),6.0,0.0,0
+Dummy (stratified random),4.33,0.0,0
+Logistic regression (no weights),2.87,0.0,0
+Logistic regression (weighted),4.67,0.0,0
+Random forest (weighted),2.13,0.0,0
+XGBoost (weighted),1.0,100.0,15

@@ -1,0 +1,7 @@
+model,Balanced accuracy (macro),Weighted AUC,Weighted F1
+Dummy (majority class),0.100 ± 0.000,0.500 ± 0.000,0.177 ± 0.003
+Dummy (stratified random),0.100 ± 0.002,0.500 ± 0.002,0.204 ± 0.003
+Logistic regression (no weights),0.119 ± 0.001,0.630 ± 0.002,0.255 ± 0.003
+Logistic regression (weighted),0.222 ± 0.005,0.610 ± 0.002,0.202 ± 0.003
+Random forest (weighted),0.467 ± 0.006,0.740 ± 0.002,0.319 ± 0.004
+XGBoost (weighted),0.576 ± 0.004,0.790 ± 0.003,0.413 ± 0.005

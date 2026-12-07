@@ -1,0 +1,9 @@
+# Package versions used for the thesis (Python 3.13.5), see Appendix C of the thesis
+scikit-learn==1.6.1
+xgboost==3.4.1
+pandas==2.2.3
+numpy==2.1.3
+scipy==1.15.3
+matplotlib==3.10.0
+pyarrow==19.0.0
+jupyter

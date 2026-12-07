@@ -1,0 +1,13 @@
+data,model,Balanced accuracy (macro),Weighted AUC,Weighted F1
+with rounded timestamps,Dummy (majority class),0.1,0.5,0.17699779231545543
+with rounded timestamps,Dummy (stratified random),0.10150589611656173,0.5008537464707692,0.20561185075418065
+with rounded timestamps,Logistic regression (no weights),0.11829756465209144,0.6268695987936059,0.25451353610543787
+with rounded timestamps,Logistic regression (weighted),0.2170442926057254,0.6062225138340748,0.20120365544818575
+with rounded timestamps,Random forest (weighted),0.2668449587890385,0.6416487041005868,0.2586808078770569
+with rounded timestamps,XGBoost (weighted),0.2718049253690906,0.66144275066137,0.28595296463897896
+without rounded timestamps,Dummy (majority class),0.1,0.5,0.17735587188010216
+without rounded timestamps,Dummy (stratified random),0.10035735942578002,0.5004279933261613,0.20606153281903444
+without rounded timestamps,Logistic regression (no weights),0.12028938454912111,0.6307276975164297,0.2595959474428694
+without rounded timestamps,Logistic regression (weighted),0.22586845209502684,0.6093727357454028,0.19987487389666975
+without rounded timestamps,Random forest (weighted),0.25619160049125833,0.642391403586492,0.2622138204864245
+without rounded timestamps,XGBoost (weighted),0.2600467669033971,0.6584708435594175,0.28682642837980094

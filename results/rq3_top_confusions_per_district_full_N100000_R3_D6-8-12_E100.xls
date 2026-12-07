@@ -1,0 +1,31 @@
+district,actual group,predicted as,% of errors in the district,% of the actual group
+Central,Other,Larceny,9.7,33.0
+Central,Larceny,Fraud,8.2,9.7
+Central,Larceny,Prop. damage & fire,7.6,9.1
+Northern,Larceny,Theft & property,8.7,12.5
+Northern,Larceny,Fraud,7.8,11.1
+Northern,Other,Larceny,6.6,27.0
+Mission,Larceny,Theft & property,6.0,17.6
+Mission,Larceny,Violent & personal,5.4,16.1
+Mission,Larceny,Fraud,4.8,14.1
+Southern,Larceny,Prop. damage & fire,8.1,20.2
+Southern,Other,Drug & Alcohol,4.7,15.6
+Southern,Larceny,Fraud,4.6,11.4
+Bayview,Theft & property,Vehicle & traffic,10.8,46.8
+Bayview,Other,Vehicle & traffic,10.3,43.1
+Bayview,Larceny,Vehicle & traffic,10.0,36.9
+Tenderloin,Other,Drug & Alcohol,21.6,52.8
+Tenderloin,Violent & personal,Drug & Alcohol,11.5,48.0
+Tenderloin,Larceny,Drug & Alcohol,8.5,33.0
+Ingleside,Larceny,Theft & property,13.3,41.5
+Ingleside,Other,Theft & property,6.7,27.2
+Ingleside,Larceny,Fraud,6.1,18.9
+Taraval,Larceny,Fraud,14.4,32.7
+Taraval,Larceny,Theft & property,13.7,31.2
+Taraval,Other,Fraud,11.1,42.1
+Richmond,Larceny,Theft & property,12.3,17.5
+Richmond,Larceny,Fraud,12.3,17.4
+Richmond,Other,Fraud,9.5,31.8
+Park,Larceny,Theft & property,15.1,29.9
+Park,Larceny,Public order & vice,9.5,18.9
+Park,Other,Theft & property,8.5,27.3

@@ -1,0 +1,16 @@
+model 1,model 2,mean diff (1-2),t,p (Bonferroni),significant
+Dummy (majority class),Dummy (stratified random),0.0003,0.2573,1.0,no
+Dummy (majority class),Logistic regression (no weights),-0.0181,-44.8606,0.0,yes
+Dummy (majority class),Logistic regression (weighted),-0.1168,-29.581,0.0,yes
+Dummy (majority class),Random forest (weighted),-0.1672,-68.3624,0.0,yes
+Dummy (majority class),XGBoost (weighted),-0.1714,-65.0177,0.0,yes
+Dummy (stratified random),Logistic regression (no weights),-0.0184,-15.7838,0.0,yes
+Dummy (stratified random),Logistic regression (weighted),-0.1171,-27.3173,0.0,yes
+Dummy (stratified random),Random forest (weighted),-0.1675,-60.477,0.0,yes
+Dummy (stratified random),XGBoost (weighted),-0.1716,-56.8639,0.0,yes
+Logistic regression (no weights),Logistic regression (weighted),-0.0987,-25.9481,0.0,yes
+Logistic regression (no weights),Random forest (weighted),-0.1491,-64.1209,0.0,yes
+Logistic regression (no weights),XGBoost (weighted),-0.1532,-62.1273,0.0,yes
+Logistic regression (weighted),Random forest (weighted),-0.0504,-16.7701,0.0,yes
+Logistic regression (weighted),XGBoost (weighted),-0.0545,-16.9963,0.0,yes
+Random forest (weighted),XGBoost (weighted),-0.0041,-2.4704,0.4044,no
